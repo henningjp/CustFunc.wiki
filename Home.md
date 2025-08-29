@@ -40,7 +40,6 @@ Contributions to the CustFunc project are welcomed and encouraged!  Become a Con
 # Development Guidance 
 
 * [[Contributing: git development workflow]]  
-* [[Collaborating: git development workflow]]  
 * [[Coding Guidelines]]
 
 # Frequently Asked Questions
