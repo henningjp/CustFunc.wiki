@@ -1,6 +1,6 @@
 This documentation aims to document how contributors should work when using Git, GitHub, and the development workflow. This workflow supports the parallel development on multiple major versions of CoolProp. However, older versions only get bug fixes and no new features. This Git workflow is **greatly** inspired by the development workflow of the [Structured Dynamics](http://www.doctrine-project.org/) project.  Very similar instructions and workflow can be found at [The Beginner's Guide to Contributing to a Github Project](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/)
 
-# [[Contributors vs Collaborators|Contributors-vs-Collaborators]]  
+# Contributors vs Collaborators
   
 There is only one Custfunc collaborator.  The collaboration workflow is not documented here. 
 
@@ -12,7 +12,7 @@ A contributor can be anyone! It could be you. Continue reading this section if y
 
 ## Overview
 
-![CoolProp's Git Development Workflow](https://github.com/henningjp/WikiImages/blob/master/GItHub%20Workflow.png)
+![CoolProp's Git Development Workflow](https://github.com/henningjp/WikiImages/blob/master/CustFunc%20Workflow%20tr.png)
 
 ## Who is a contributor? 
 A contributor can be anyone! It could be you. Continue reading this section if you wish to get involved and contribute back to CustFunc.
