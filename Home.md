@@ -1,3 +1,6 @@
+
+<img width="703" height="185" alt="CustFunc" src="https://github.com/user-attachments/assets/eaa17f11-dfd2-45a1-9a20-d7febeab8c4e" />
+
 # Welcome to the CustFunc wiki!
 
 This is the CustFunc main repository for active development.  If you wish to contribute, please fork from this repository and make pull from your own fork.  These purpose of these wiki pages is to provide guidance on contributing using git and Github and to help new contributors understand how the process works.
