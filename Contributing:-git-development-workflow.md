@@ -2,7 +2,7 @@ This documentation aims to document how contributors should work when using Git,
 
 # Contributors vs Collaborators 
   
-There is only one Custfunc collaborator.  The collaboration workflow is not documented here. 
+Typically, **_Collaborators_** consist of the core development team on a project and maintain control of what changes make it into the code.  **_Contributors_** consist of anyone else that would like to develop and submit code for review and merging into the main code project.  There is only one **Custfunc** collaborator.  The collaboration workflow is not documented here. 
 
 # Contributor Workflow
 
